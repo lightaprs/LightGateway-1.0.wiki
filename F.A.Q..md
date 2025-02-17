@@ -2,7 +2,7 @@
 
 A. LightGateway is shipped with a 433 MHz rubber duck antenna, allowing you to begin using the module immediately. However, please note that this antenna is low-cost and low-gain (2 dBi). Manage your expectations accordingly.
 
-**Q. Does LightTracker Plus support 0.96 inch OLED screens?**
+**Q. Does LightGateway support 0.96 inch OLED screens?**
 
 A. Yes, it does. However, you will need to purchase an OLED screen separately, ensuring it has the correct pinout order (VCC, GND, SCL, SDA). 
 
